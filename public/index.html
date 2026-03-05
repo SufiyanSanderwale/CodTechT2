@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Live Chat Application</h2>
+
+    <div id="chatBox"></div>
+
+   <input type="text" id="message" placeholder="Type message" onkeydown="handleEnter(event)">
+    <button onclick="sendMessage()">Send</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
